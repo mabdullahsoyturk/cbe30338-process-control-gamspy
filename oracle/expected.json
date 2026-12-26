@@ -1,0 +1,193 @@
+{
+ "models/03_04_first_order_plus_delay.py": {
+  "source": "notebooks/03.04-Fitting-First-Order-plus-Time-Delay-to-Step-Response.ipynb",
+  "kind": "executed",
+  "note": "The step response was computed from its closed form instead of with the control package; it gives the same error as printed in the notebook for its first guess (0.0077632). The error function of the notebook was minimised with Nelder-Mead from 27 starts. The single search of the notebook stops earlier, at K = 0.00512, tau = 8.04, tau_d = 4.61.",
+  "rtol": 0.0001,
+  "expected": {
+   "iae": 0.002109942010867018,
+   "K": 0.00512407494517968,
+   "tau": 8.14626403523032,
+   "tau_d": 4.519949560872099
+  }
+ },
+ "models/06_03_refinery.py": {
+  "source": "notebooks/06.03-Linear-Programming.ipynb",
+  "kind": "executed",
+  "note": "The notebook solves the case with a limit of 2001; the case with 2000 is the model of 06.99, which prints 573517.24.",
+  "expected": {
+   "objective_2001": 573692.2758620693,
+   "crude_2001": {
+    "crude_1": 26199.310344827587,
+    "crude_2": 6910.344827586199
+   },
+   "products_2001": {
+    "gasoline": 24000.0,
+    "kerosene": 2001.0,
+    "fuel_oil": 5107.655172413791,
+    "residual": 2000.9999999999995
+   },
+   "objective": 573517.2413793104,
+   "crude": {
+    "crude_1": 26206.896551724138,
+    "crude_2": 6896.551724137928
+   },
+   "value_of_kerosene_limit": 175.03448275862058
+  }
+ },
+ "models/06_05_coin_change.py": {
+  "source": "notebooks/06.05-Linear-Programming-in-Pyomo.ipynb",
+  "kind": "executed",
+  "expected": {
+   "cents_83": {
+    "penny": 3.0,
+    "nickel": 1.0,
+    "dime": 0.0,
+    "quarter": 1.0,
+    "half-dollar": 1.0
+   },
+   "cents_1034": {
+    "penny": 4,
+    "nickel": 1,
+    "dime": 0,
+    "quarter": 41
+   }
+  }
+ },
+ "models/06_05_integer_production.py": {
+  "source": "notebooks/06.05-Linear-Programming-in-Pyomo.ipynb",
+  "kind": "executed",
+  "note": "The output stored in the notebook (0 and 80 units) does not belong to its code.",
+  "expected": {
+   "objective": 2800.0,
+   "x": [
+    40.0,
+    40.0
+   ]
+  }
+ },
+ "models/07_01_pharmacokinetics.py": {
+  "source": "notebooks/07.01-Simulation-and-Optimal-Control-in-Pharmacokinetics.ipynb",
+  "kind": "executed",
+  "rtol": 1e-05,
+  "atol": 0.0001,
+  "expected": {
+   "setpoint": 585.5401074379002,
+   "setpoint_c": [
+    0,
+    25.00000000022162,
+    25.00000000021512,
+    25.00000000021512,
+    25.00000000021512,
+    25.00000000021512,
+    25.00000000021512,
+    25.00000000021512,
+    25.00000000021512,
+    25.00000000021512,
+    25.00000000021512,
+    25.00000000021512,
+    25.00000000021512,
+    25.00000000021512,
+    25.00000000021512,
+    25.00000000021512,
+    25.00000000021512,
+    25.00000000021512,
+    25.00000000021512,
+    25.00000000021512,
+    25.000000003819743
+   ],
+   "target": 295.8450687543299
+  }
+ },
+ "models/07_03_pendulum.py": {
+  "source": "notebooks/07.03-Simulation-in-Pyomo.ipynb",
+  "kind": "executed",
+  "note": "scipy simulation of the notebook with tighter tolerances and 101 output points, compared every time unit.",
+  "rtol": 0.0001,
+  "atol": 1e-05,
+  "expected": {
+   "omega": [
+    0.0,
+    -0.9149812830269043,
+    -4.00441560640132,
+    0.37362934699388073,
+    3.0047832324002197,
+    -1.6749866519739582,
+    -1.042781983583049,
+    2.2658472697914904,
+    -0.9931130699401648,
+    -0.7851072110001581,
+    1.5638581155882327
+   ],
+   "theta": [
+    3.04,
+    2.6951863717080227,
+    0.21695780775988674,
+    -1.8724934816290786,
+    0.44400471375553885,
+    1.1535670174063994,
+    -1.0598663693595942,
+    -0.049835541197663216,
+    0.8290710397876745,
+    -0.7055917779926139,
+    0.03178835200106875
+   ]
+  }
+ },
+ "models/07_05_first_order_step.py": {
+  "source": "notebooks/07.05-First-Order-System-in-Pyomo.ipynb",
+  "kind": "executed",
+  "atol": 1e-05,
+  "expected": {
+   "y": [
+    0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.8333333333333339,
+    3.3255101165980805,
+    4.327060071292309,
+    4.729560535338023,
+    4.891316444564214,
+    4.956322516623351
+   ]
+  }
+ },
+ "models/07_06_path_planning_car.py": {
+  "source": "notebooks/07.06-Path-Planning-for-a-Simple-Car.ipynb",
+  "kind": "executed",
+  "note": "Local optimum: the best of 40 random ipopt starts of the notebook's model.",
+  "rtol": 1e-05,
+  "expected": {
+   "objective": 0.884999094748159
+  }
+ },
+ "models/07_08_path_constraints.py": {
+  "source": "notebooks/07.08-Path-Constraints.ipynb",
+  "kind": "executed",
+  "rtol": 1e-05,
+  "expected": {
+   "objective": 0.16981235698812433,
+   "x1_final": -0.22330770820866047
+  }
+ },
+ "models/09_01_state_task_network.py": {
+  "source": "notebooks/09.01-Scheduling-Multipurpose-Batch-Processes-using-State--Task-Networks.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 6992.9167,
+   "value": 7017.9167,
+   "cost": 25.0
+  }
+ },
+ "models/09_03_machine_bottleneck.py": {
+  "source": "notebooks/09.03-Machine-Bottleneck.ipynb",
+  "kind": "executed",
+  "expected": {
+   "one_machine": 16.0,
+   "two_machines": -15.0,
+   "three_machines": -25.0
+  }
+ }
+}
